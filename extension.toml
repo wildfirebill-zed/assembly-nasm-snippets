@@ -1,0 +1,8 @@
+id = "assembly-nasm-snippets"
+name = "Assembly (NASM) Snippets"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "Snippets for Assembly (NASM)."
+repository = "https://github.com/example/assembly-nasm-snippets"
+snippets = ['./snippets/assembly.json']
